@@ -5,7 +5,7 @@
 
 Me chamo Matheus Viana, tenho 22 anos e sou apaixonado por tecnologia e inovação. Possuo formação técnica em Informática (Etec Itaquaquecetuba). Atualmente, estou no 7º semestre de Engenharia de Software na Universidade Mogi das Cruzes (UMC), com previsão de formatura no próximo semestre.
 
-Profissionalmente, atuo como Assistente de TI na Kiss Beauty Group Brasil, onde contribuo com inovação, desenvolvimento de novos projetos, SAP, infraestrutura e sistemas.
+Profissionalmente, atuo como Assistente de TI na Kiss Beauty Group Brasil, onde contribuo com inovação, desenvolvimento de novos projetos, SAP Abap e Funcional e desenvolvimento de arquitetura de sistemas. Além do período de 2 anos que foi possível a aquisição do conhecimento de infraestrutura, o que me torna um profissional com uma vasta visão, desde o código até a hospedagem.
 
 Estou em constante evolução, atualmente aprofundando meus conhecimentos em desenvolvimento em **SAP** e **C#** e estudando para a certificação **AWS Cloud Practitioner**, com o objetivo de consolidar minha carreira na área de tecnologia e fortalecer minha presença digital.
 
